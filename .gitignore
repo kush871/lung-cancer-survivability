@@ -1,0 +1,17 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+
+# Environment and config
+.env
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Data and model artifacts
+data/
+models/
+
+# OS-specific
+.DS_Store
+Thumbs.db
